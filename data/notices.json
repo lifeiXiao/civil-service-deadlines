@@ -2,13 +2,25 @@
   {
     "region_id": "guangdong",
     "year": 2027,
+    "title": "广东省2027年考试录用公务员笔试考前温馨提示",
+    "url": "https://rsks.gd.gov.cn/zwgk/gzdt/content/post_4990099.html",
+    "content_hash": "4e85f792d0046bb0a12594f558ac92fbcc94d0a038916be1a60bc218a2fb3463",
+    "events": {},
+    "review": true,
+    "first_seen_at": "2026-12-06T11:59:55+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
+    "conflicts": []
+  },
+  {
+    "region_id": "guangdong",
+    "year": 2027,
     "title": "广东省2027年考试录用公务员笔试身份核验报到温馨提示",
     "url": "https://rsks.gd.gov.cn/zwgk/gzdt/content/post_4988859.html",
     "content_hash": "106801cabe8eb93a6afaec44438ba4638fa76b63df1f7bd28b82f0103394edd8",
     "events": {},
     "review": true,
     "first_seen_at": "2026-12-04T06:09:28+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -61,7 +73,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-21T12:01:23+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -95,7 +107,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-18T12:30:17+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -129,7 +141,7 @@
     },
     "review": true,
     "first_seen_at": "2026-11-18T12:30:17+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -156,7 +168,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -183,7 +195,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -195,7 +207,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -222,7 +234,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -234,7 +246,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -246,7 +258,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -299,7 +311,7 @@
     },
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -333,7 +345,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -345,7 +357,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -372,7 +384,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -392,7 +404,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -404,7 +416,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -445,7 +457,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   },
   {
@@ -539,7 +551,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-05T12:26:37+08:00",
+    "last_seen_at": "2026-12-06T11:59:55+08:00",
     "conflicts": []
   }
 ]
