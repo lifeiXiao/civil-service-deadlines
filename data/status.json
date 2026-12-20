@@ -1,13 +1,13 @@
 {
-  "last_attempt_at": "2026-12-19T10:17:14+08:00",
-  "finished_at": "2026-12-19T10:20:34+08:00",
+  "last_attempt_at": "2026-12-20T09:58:50+08:00",
+  "finished_at": "2026-12-20T10:02:12+08:00",
   "cycle_year": 2027,
-  "last_full_check_at": "2026-12-19T10:20:34+08:00",
+  "last_full_check_at": "2026-12-20T10:02:12+08:00",
   "schedule": "每天北京时间 07:23（GitHub 调度可能延迟）",
   "sources": [
     {
       "id": "anhui",
-      "checked_at": "2026-12-19T10:17:51+08:00",
+      "checked_at": "2026-12-20T09:59:22+08:00",
       "state": "error",
       "errors": [
         {
@@ -25,16 +25,16 @@
     },
     {
       "id": "beijing",
-      "checked_at": "2026-12-19T10:17:14+08:00",
+      "checked_at": "2026-12-20T09:58:50+08:00",
       "state": "ok",
       "errors": [],
       "pages_checked": 6,
       "notices_found": 4,
-      "last_success_at": "2026-12-19T10:17:14+08:00"
+      "last_success_at": "2026-12-20T09:58:50+08:00"
     },
     {
       "id": "chongqing",
-      "checked_at": "2026-12-19T10:18:54+08:00",
+      "checked_at": "2026-12-20T10:00:15+08:00",
       "state": "error",
       "errors": [
         {
@@ -48,12 +48,12 @@
     },
     {
       "id": "fujian",
-      "checked_at": "2026-12-19T10:17:58+08:00",
+      "checked_at": "2026-12-20T09:59:25+08:00",
       "state": "error",
       "errors": [
         {
           "url": "https://gwykl.fujian.gov.cn/",
-          "message": "<urlopen error [Errno 101] Network is unreachable>"
+          "message": "官网返回验证页面或不可用页面"
         }
       ],
       "pages_checked": 0,
@@ -62,7 +62,7 @@
     },
     {
       "id": "gansu",
-      "checked_at": "2026-12-19T10:19:43+08:00",
+      "checked_at": "2026-12-20T10:01:07+08:00",
       "state": "error",
       "errors": [
         {
@@ -80,21 +80,25 @@
     },
     {
       "id": "guangdong",
-      "checked_at": "2026-12-19T10:18:21+08:00",
+      "checked_at": "2026-12-20T09:59:49+08:00",
       "state": "ok",
       "errors": [
         {
           "url": "https://hrss.gd.gov.cn/zwgk/gwyzk/",
-          "message": "HTTP Error 404: Not Found"
+          "message": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://rsks.gd.gov.cn/",
+          "message": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ],
-      "pages_checked": 9,
-      "notices_found": 7,
-      "last_success_at": "2026-12-19T10:18:21+08:00"
+      "pages_checked": 2,
+      "notices_found": 1,
+      "last_success_at": "2026-12-20T09:59:49+08:00"
     },
     {
       "id": "guangxi",
-      "checked_at": "2026-12-19T10:18:44+08:00",
+      "checked_at": "2026-12-20T09:59:51+08:00",
       "state": "error",
       "errors": [
         {
@@ -108,7 +112,7 @@
     },
     {
       "id": "guizhou",
-      "checked_at": "2026-12-19T10:19:11+08:00",
+      "checked_at": "2026-12-20T10:00:42+08:00",
       "state": "error",
       "errors": [
         {
@@ -126,7 +130,7 @@
     },
     {
       "id": "hainan",
-      "checked_at": "2026-12-19T10:18:45+08:00",
+      "checked_at": "2026-12-20T10:00:15+08:00",
       "state": "error",
       "errors": [
         {
@@ -144,7 +148,7 @@
     },
     {
       "id": "hebei",
-      "checked_at": "2026-12-19T10:17:14+08:00",
+      "checked_at": "2026-12-20T09:58:50+08:00",
       "state": "error",
       "errors": [
         {
@@ -162,7 +166,7 @@
     },
     {
       "id": "heilongjiang",
-      "checked_at": "2026-12-19T10:17:38+08:00",
+      "checked_at": "2026-12-20T09:59:08+08:00",
       "state": "error",
       "errors": [
         {
@@ -176,7 +180,7 @@
     },
     {
       "id": "henan",
-      "checked_at": "2026-12-19T10:18:15+08:00",
+      "checked_at": "2026-12-20T09:59:44+08:00",
       "state": "error",
       "errors": [
         {
@@ -194,16 +198,16 @@
     },
     {
       "id": "hubei",
-      "checked_at": "2026-12-19T10:18:17+08:00",
+      "checked_at": "2026-12-20T09:59:46+08:00",
       "state": "ok",
       "errors": [],
       "pages_checked": 2,
       "notices_found": 1,
-      "last_success_at": "2026-12-19T10:18:17+08:00"
+      "last_success_at": "2026-12-20T09:59:46+08:00"
     },
     {
       "id": "hunan",
-      "checked_at": "2026-12-19T10:18:18+08:00",
+      "checked_at": "2026-12-20T09:59:47+08:00",
       "state": "error",
       "errors": [
         {
@@ -212,7 +216,7 @@
         },
         {
           "url": "https://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/",
-          "message": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>"
+          "message": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ],
       "pages_checked": 0,
@@ -221,16 +225,16 @@
     },
     {
       "id": "jiangsu",
-      "checked_at": "2026-12-19T10:17:43+08:00",
+      "checked_at": "2026-12-20T09:59:15+08:00",
       "state": "ok",
       "errors": [],
       "pages_checked": 4,
       "notices_found": 2,
-      "last_success_at": "2026-12-19T10:17:43+08:00"
+      "last_success_at": "2026-12-20T09:59:15+08:00"
     },
     {
       "id": "jiangxi",
-      "checked_at": "2026-12-19T10:18:03+08:00",
+      "checked_at": "2026-12-20T09:59:26+08:00",
       "state": "error",
       "errors": [
         {
@@ -248,7 +252,7 @@
     },
     {
       "id": "jilin",
-      "checked_at": "2026-12-19T10:17:33+08:00",
+      "checked_at": "2026-12-20T09:59:03+08:00",
       "state": "error",
       "errors": [
         {
@@ -262,7 +266,7 @@
     },
     {
       "id": "liaoning",
-      "checked_at": "2026-12-19T10:17:27+08:00",
+      "checked_at": "2026-12-20T09:58:58+08:00",
       "state": "limited",
       "errors": [
         {
@@ -276,7 +280,7 @@
     },
     {
       "id": "national",
-      "checked_at": "2026-12-19T10:17:14+08:00",
+      "checked_at": "2026-12-20T09:58:50+08:00",
       "state": "limited",
       "errors": [
         {
@@ -298,21 +302,21 @@
     },
     {
       "id": "neimenggu",
-      "checked_at": "2026-12-19T10:17:26+08:00",
+      "checked_at": "2026-12-20T09:58:58+08:00",
       "state": "ok",
       "errors": [],
       "pages_checked": 5,
       "notices_found": 2,
-      "last_success_at": "2026-12-19T10:17:26+08:00"
+      "last_success_at": "2026-12-20T09:58:58+08:00"
     },
     {
       "id": "ningxia",
-      "checked_at": "2026-12-19T10:20:01+08:00",
+      "checked_at": "2026-12-20T10:01:31+08:00",
       "state": "error",
       "errors": [
         {
           "url": "https://www.nxpta.com/",
-          "message": "HTTP Error 403: Forbidden"
+          "message": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ],
       "pages_checked": 0,
@@ -321,7 +325,7 @@
     },
     {
       "id": "qinghai",
-      "checked_at": "2026-12-19T10:20:01+08:00",
+      "checked_at": "2026-12-20T10:01:29+08:00",
       "state": "error",
       "errors": [
         {
@@ -335,7 +339,7 @@
     },
     {
       "id": "shaanxi",
-      "checked_at": "2026-12-19T10:19:40+08:00",
+      "checked_at": "2026-12-20T10:01:06+08:00",
       "state": "error",
       "errors": [
         {
@@ -353,7 +357,7 @@
     },
     {
       "id": "shandong",
-      "checked_at": "2026-12-19T10:18:05+08:00",
+      "checked_at": "2026-12-20T09:59:41+08:00",
       "state": "ok",
       "errors": [
         {
@@ -367,11 +371,11 @@
       ],
       "pages_checked": 1,
       "notices_found": 1,
-      "last_success_at": "2026-12-19T10:18:05+08:00"
+      "last_success_at": "2026-12-20T09:59:41+08:00"
     },
     {
       "id": "shanghai",
-      "checked_at": "2026-12-19T10:17:41+08:00",
+      "checked_at": "2026-12-20T09:59:11+08:00",
       "state": "ok",
       "errors": [
         {
@@ -381,11 +385,11 @@
       ],
       "pages_checked": 1,
       "notices_found": 1,
-      "last_success_at": "2026-12-19T10:17:41+08:00"
+      "last_success_at": "2026-12-20T09:59:11+08:00"
     },
     {
       "id": "shanxi",
-      "checked_at": "2026-12-19T10:17:16+08:00",
+      "checked_at": "2026-12-20T09:58:51+08:00",
       "state": "error",
       "errors": [
         {
@@ -399,7 +403,7 @@
     },
     {
       "id": "sichuan",
-      "checked_at": "2026-12-19T10:19:08+08:00",
+      "checked_at": "2026-12-20T10:00:37+08:00",
       "state": "ok",
       "errors": [
         {
@@ -413,11 +417,11 @@
       ],
       "pages_checked": 1,
       "notices_found": 1,
-      "last_success_at": "2026-12-19T10:19:08+08:00"
+      "last_success_at": "2026-12-20T10:00:37+08:00"
     },
     {
       "id": "tianjin",
-      "checked_at": "2026-12-19T10:17:14+08:00",
+      "checked_at": "2026-12-20T09:58:50+08:00",
       "state": "error",
       "errors": [
         {
@@ -431,7 +435,7 @@
     },
     {
       "id": "xinjiang",
-      "checked_at": "2026-12-19T10:20:05+08:00",
+      "checked_at": "2026-12-20T10:01:33+08:00",
       "state": "error",
       "errors": [
         {
@@ -440,7 +444,7 @@
         },
         {
           "url": "https://www.xjkunlun.cn/",
-          "message": "HTTP Error 420: "
+          "message": "<urlopen error _ssl.c:994: The handshake operation timed out>"
         }
       ],
       "pages_checked": 0,
@@ -449,12 +453,12 @@
     },
     {
       "id": "xizang",
-      "checked_at": "2026-12-19T10:19:37+08:00",
+      "checked_at": "2026-12-20T10:01:04+08:00",
       "state": "error",
       "errors": [
         {
           "url": "https://hrss.xizang.gov.cn/",
-          "message": "<urlopen error [Errno 104] Connection reset by peer>"
+          "message": "HTTP Error 508: "
         }
       ],
       "pages_checked": 0,
@@ -463,7 +467,7 @@
     },
     {
       "id": "yunnan",
-      "checked_at": "2026-12-19T10:19:35+08:00",
+      "checked_at": "2026-12-20T10:01:04+08:00",
       "state": "error",
       "errors": [
         {
@@ -477,7 +481,7 @@
     },
     {
       "id": "zhejiang",
-      "checked_at": "2026-12-19T10:17:47+08:00",
+      "checked_at": "2026-12-20T09:59:15+08:00",
       "state": "ok",
       "errors": [
         {
@@ -491,7 +495,7 @@
       ],
       "pages_checked": 2,
       "notices_found": 2,
-      "last_success_at": "2026-12-19T10:17:47+08:00"
+      "last_success_at": "2026-12-20T09:59:15+08:00"
     }
   ],
   "summary": {
