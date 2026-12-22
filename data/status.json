@@ -1,13 +1,13 @@
 {
-  "last_attempt_at": "2026-12-21T10:17:30+08:00",
-  "finished_at": "2026-12-21T10:21:12+08:00",
+  "last_attempt_at": "2026-12-22T11:57:59+08:00",
+  "finished_at": "2026-12-22T12:01:15+08:00",
   "cycle_year": 2027,
-  "last_full_check_at": "2026-12-21T10:21:12+08:00",
+  "last_full_check_at": "2026-12-22T12:01:15+08:00",
   "schedule": "每天北京时间 07:23（GitHub 调度可能延迟）",
   "sources": [
     {
       "id": "anhui",
-      "checked_at": "2026-12-21T10:18:22+08:00",
+      "checked_at": "2026-12-22T11:58:34+08:00",
       "state": "error",
       "errors": [
         {
@@ -25,16 +25,16 @@
     },
     {
       "id": "beijing",
-      "checked_at": "2026-12-21T10:17:30+08:00",
+      "checked_at": "2026-12-22T11:57:59+08:00",
       "state": "ok",
       "errors": [],
       "pages_checked": 6,
       "notices_found": 4,
-      "last_success_at": "2026-12-21T10:17:30+08:00"
+      "last_success_at": "2026-12-22T11:57:59+08:00"
     },
     {
       "id": "chongqing",
-      "checked_at": "2026-12-21T10:19:41+08:00",
+      "checked_at": "2026-12-22T11:59:32+08:00",
       "state": "error",
       "errors": [
         {
@@ -48,12 +48,12 @@
     },
     {
       "id": "fujian",
-      "checked_at": "2026-12-21T10:18:23+08:00",
+      "checked_at": "2026-12-22T11:58:42+08:00",
       "state": "error",
       "errors": [
         {
           "url": "https://gwykl.fujian.gov.cn/",
-          "message": "<urlopen error [Errno 101] Network is unreachable>"
+          "message": "官网返回验证页面或不可用页面"
         }
       ],
       "pages_checked": 0,
@@ -62,7 +62,7 @@
     },
     {
       "id": "gansu",
-      "checked_at": "2026-12-21T10:20:32+08:00",
+      "checked_at": "2026-12-22T12:00:24+08:00",
       "state": "error",
       "errors": [
         {
@@ -80,7 +80,7 @@
     },
     {
       "id": "guangdong",
-      "checked_at": "2026-12-21T10:18:51+08:00",
+      "checked_at": "2026-12-22T11:59:02+08:00",
       "state": "ok",
       "errors": [
         {
@@ -94,11 +94,11 @@
       ],
       "pages_checked": 2,
       "notices_found": 1,
-      "last_success_at": "2026-12-21T10:18:51+08:00"
+      "last_success_at": "2026-12-22T11:59:02+08:00"
     },
     {
       "id": "guangxi",
-      "checked_at": "2026-12-21T10:19:17+08:00",
+      "checked_at": "2026-12-22T11:59:08+08:00",
       "state": "error",
       "errors": [
         {
@@ -112,7 +112,7 @@
     },
     {
       "id": "guizhou",
-      "checked_at": "2026-12-21T10:19:52+08:00",
+      "checked_at": "2026-12-22T11:59:55+08:00",
       "state": "error",
       "errors": [
         {
@@ -130,7 +130,7 @@
     },
     {
       "id": "hainan",
-      "checked_at": "2026-12-21T10:19:17+08:00",
+      "checked_at": "2026-12-22T11:59:30+08:00",
       "state": "error",
       "errors": [
         {
@@ -148,7 +148,7 @@
     },
     {
       "id": "hebei",
-      "checked_at": "2026-12-21T10:17:30+08:00",
+      "checked_at": "2026-12-22T11:57:59+08:00",
       "state": "error",
       "errors": [
         {
@@ -166,7 +166,7 @@
     },
     {
       "id": "heilongjiang",
-      "checked_at": "2026-12-21T10:18:00+08:00",
+      "checked_at": "2026-12-22T11:58:20+08:00",
       "state": "error",
       "errors": [
         {
@@ -180,7 +180,7 @@
     },
     {
       "id": "henan",
-      "checked_at": "2026-12-21T10:18:45+08:00",
+      "checked_at": "2026-12-22T11:58:55+08:00",
       "state": "error",
       "errors": [
         {
@@ -198,16 +198,16 @@
     },
     {
       "id": "hubei",
-      "checked_at": "2026-12-21T10:18:47+08:00",
+      "checked_at": "2026-12-22T11:58:57+08:00",
       "state": "ok",
       "errors": [],
       "pages_checked": 2,
       "notices_found": 1,
-      "last_success_at": "2026-12-21T10:18:47+08:00"
+      "last_success_at": "2026-12-22T11:58:57+08:00"
     },
     {
       "id": "hunan",
-      "checked_at": "2026-12-21T10:18:51+08:00",
+      "checked_at": "2026-12-22T11:59:00+08:00",
       "state": "error",
       "errors": [
         {
@@ -225,16 +225,16 @@
     },
     {
       "id": "jiangsu",
-      "checked_at": "2026-12-21T10:18:11+08:00",
+      "checked_at": "2026-12-22T11:58:25+08:00",
       "state": "ok",
       "errors": [],
       "pages_checked": 4,
       "notices_found": 2,
-      "last_success_at": "2026-12-21T10:18:11+08:00"
+      "last_success_at": "2026-12-22T11:58:25+08:00"
     },
     {
       "id": "jiangxi",
-      "checked_at": "2026-12-21T10:18:25+08:00",
+      "checked_at": "2026-12-22T11:58:43+08:00",
       "state": "error",
       "errors": [
         {
@@ -252,7 +252,7 @@
     },
     {
       "id": "jilin",
-      "checked_at": "2026-12-21T10:17:52+08:00",
+      "checked_at": "2026-12-22T11:58:15+08:00",
       "state": "error",
       "errors": [
         {
@@ -266,7 +266,7 @@
     },
     {
       "id": "liaoning",
-      "checked_at": "2026-12-21T10:17:51+08:00",
+      "checked_at": "2026-12-22T11:58:11+08:00",
       "state": "limited",
       "errors": [
         {
@@ -280,7 +280,7 @@
     },
     {
       "id": "national",
-      "checked_at": "2026-12-21T10:17:30+08:00",
+      "checked_at": "2026-12-22T11:57:59+08:00",
       "state": "limited",
       "errors": [
         {
@@ -302,21 +302,21 @@
     },
     {
       "id": "neimenggu",
-      "checked_at": "2026-12-21T10:17:44+08:00",
+      "checked_at": "2026-12-22T11:58:08+08:00",
       "state": "ok",
       "errors": [],
       "pages_checked": 5,
       "notices_found": 2,
-      "last_success_at": "2026-12-21T10:17:44+08:00"
+      "last_success_at": "2026-12-22T11:58:08+08:00"
     },
     {
       "id": "ningxia",
-      "checked_at": "2026-12-21T10:20:42+08:00",
+      "checked_at": "2026-12-22T12:00:45+08:00",
       "state": "error",
       "errors": [
         {
           "url": "https://www.nxpta.com/",
-          "message": "HTTP Error 403: Forbidden"
+          "message": "<urlopen error [Errno 101] Network is unreachable>"
         }
       ],
       "pages_checked": 0,
@@ -325,7 +325,7 @@
     },
     {
       "id": "qinghai",
-      "checked_at": "2026-12-21T10:20:42+08:00",
+      "checked_at": "2026-12-22T12:00:27+08:00",
       "state": "error",
       "errors": [
         {
@@ -339,7 +339,7 @@
     },
     {
       "id": "shaanxi",
-      "checked_at": "2026-12-21T10:20:15+08:00",
+      "checked_at": "2026-12-22T12:00:21+08:00",
       "state": "error",
       "errors": [
         {
@@ -357,7 +357,7 @@
     },
     {
       "id": "shandong",
-      "checked_at": "2026-12-21T10:18:38+08:00",
+      "checked_at": "2026-12-22T11:58:51+08:00",
       "state": "ok",
       "errors": [
         {
@@ -371,11 +371,11 @@
       ],
       "pages_checked": 1,
       "notices_found": 1,
-      "last_success_at": "2026-12-21T10:18:38+08:00"
+      "last_success_at": "2026-12-22T11:58:51+08:00"
     },
     {
       "id": "shanghai",
-      "checked_at": "2026-12-21T10:18:04+08:00",
+      "checked_at": "2026-12-22T11:58:23+08:00",
       "state": "ok",
       "errors": [
         {
@@ -385,11 +385,11 @@
       ],
       "pages_checked": 1,
       "notices_found": 1,
-      "last_success_at": "2026-12-21T10:18:04+08:00"
+      "last_success_at": "2026-12-22T11:58:23+08:00"
     },
     {
       "id": "shanxi",
-      "checked_at": "2026-12-21T10:17:41+08:00",
+      "checked_at": "2026-12-22T11:58:01+08:00",
       "state": "error",
       "errors": [
         {
@@ -403,7 +403,7 @@
     },
     {
       "id": "sichuan",
-      "checked_at": "2026-12-21T10:19:43+08:00",
+      "checked_at": "2026-12-22T11:59:33+08:00",
       "state": "ok",
       "errors": [
         {
@@ -417,16 +417,16 @@
       ],
       "pages_checked": 1,
       "notices_found": 1,
-      "last_success_at": "2026-12-21T10:19:43+08:00"
+      "last_success_at": "2026-12-22T11:59:33+08:00"
     },
     {
       "id": "tianjin",
-      "checked_at": "2026-12-21T10:17:30+08:00",
+      "checked_at": "2026-12-22T11:57:59+08:00",
       "state": "error",
       "errors": [
         {
           "url": "https://hrss.tj.gov.cn/jsdw/rsksw/",
-          "message": "HTTP Error 403: Forbidden"
+          "message": "官网 robots.txt 不允许自动读取"
         }
       ],
       "pages_checked": 0,
@@ -435,7 +435,7 @@
     },
     {
       "id": "xinjiang",
-      "checked_at": "2026-12-21T10:20:42+08:00",
+      "checked_at": "2026-12-22T12:00:48+08:00",
       "state": "error",
       "errors": [
         {
@@ -453,7 +453,7 @@
     },
     {
       "id": "xizang",
-      "checked_at": "2026-12-21T10:20:08+08:00",
+      "checked_at": "2026-12-22T12:00:21+08:00",
       "state": "error",
       "errors": [
         {
@@ -467,7 +467,7 @@
     },
     {
       "id": "yunnan",
-      "checked_at": "2026-12-21T10:20:06+08:00",
+      "checked_at": "2026-12-22T12:00:19+08:00",
       "state": "error",
       "errors": [
         {
@@ -481,7 +481,7 @@
     },
     {
       "id": "zhejiang",
-      "checked_at": "2026-12-21T10:18:12+08:00",
+      "checked_at": "2026-12-22T11:58:29+08:00",
       "state": "ok",
       "errors": [
         {
@@ -495,7 +495,7 @@
       ],
       "pages_checked": 2,
       "notices_found": 2,
-      "last_success_at": "2026-12-21T10:18:12+08:00"
+      "last_success_at": "2026-12-22T11:58:29+08:00"
     }
   ],
   "summary": {
