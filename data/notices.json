@@ -16,7 +16,7 @@
     },
     "review": true,
     "first_seen_at": "2026-12-07T12:19:29+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": [
       {
         "stage": "admission",
@@ -46,7 +46,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-12-06T11:59:55+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -58,7 +58,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-12-04T06:09:28+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -70,7 +70,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-12-04T06:09:28+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -111,7 +111,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-21T12:01:23+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -145,7 +145,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-18T12:30:17+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -179,7 +179,7 @@
     },
     "review": true,
     "first_seen_at": "2026-11-18T12:30:17+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -206,7 +206,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -233,7 +233,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -245,7 +245,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -272,7 +272,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -284,7 +284,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -296,7 +296,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -349,7 +349,7 @@
     },
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -395,7 +395,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -422,7 +422,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -430,7 +430,7 @@
     "year": 2026,
     "title": "湖北省2026年度省市县乡考试录用公务员公告2026-01-12",
     "url": "https://rst.hubei.gov.cn/hbrsksw/zlplks/jglyks/hbsgwyks/zkgg/202601/t20260112_5853207.shtml",
-    "content_hash": "1352636851d76a87e22e25a1cac9f27ca5ee19dacc029fb3e9b70c86886b7dd0",
+    "content_hash": "bde70687f09a2f3a1a4b22b41dca940e4f52b89b9540f5df55811f40dfc82aeb",
     "events": {
       "exam": {
         "start": "2026-03-14",
@@ -442,8 +442,9 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
-    "conflicts": []
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "conflicts": [],
+    "changed_at": "2026-12-26T11:06:17+08:00"
   },
   {
     "region_id": "guangdong",
@@ -454,7 +455,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -495,7 +496,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   },
   {
@@ -589,7 +590,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-26T11:06:17+08:00",
     "conflicts": []
   }
 ]
