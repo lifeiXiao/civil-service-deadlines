@@ -16,7 +16,7 @@
     },
     "review": true,
     "first_seen_at": "2026-12-07T12:19:29+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": [
       {
         "stage": "admission",
@@ -46,7 +46,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-12-06T11:59:55+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -58,7 +58,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-12-04T06:09:28+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -70,7 +70,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-12-04T06:09:28+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -111,7 +111,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-21T12:01:23+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -145,7 +145,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-18T12:30:17+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -179,7 +179,7 @@
     },
     "review": true,
     "first_seen_at": "2026-11-18T12:30:17+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -206,7 +206,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -214,7 +214,7 @@
     "year": 2027,
     "title": "北京市各级机关2027年度考试录用公务员公告北京市各级机关2027年度考试录用公务员公告",
     "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202611/t20261109_4938196.html",
-    "content_hash": "6c49f26f39b721e4369ba00d856c6ab8b0bb6f0a92c2e4e4aa631320cba5d358",
+    "content_hash": "b84d4612064d2e65bf2168bbef57b8b36d308d15229234d6a22cbb50c9008522",
     "events": {
       "registration": {
         "start": "2026-11-12T09:00:00+08:00",
@@ -233,27 +233,29 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
-    "conflicts": []
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
+    "conflicts": [],
+    "changed_at": "2026-12-27T10:39:25+08:00"
   },
   {
     "region_id": "beijing",
     "year": 2026,
     "title": "北京市各级机关2026年度考试录用公务员笔试合格分数线北京市各级机关2026年度考试录用公务员笔试合格分数线",
     "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202601/t20260105_4400092.html",
-    "content_hash": "6725df5390c775e203f5b778e4d78e7c7d8bdbeaffec8ef4ac9982b430b97a6e",
+    "content_hash": "9d79437391c571e849576147cbcd251eaf2394c560452c59283fbf8050a2b67d",
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
-    "conflicts": []
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
+    "conflicts": [],
+    "changed_at": "2026-12-27T10:39:25+08:00"
   },
   {
     "region_id": "beijing",
     "year": 2026,
     "title": "北京市各级机关2026年度考试录用公务员公告北京市各级机关2026年度考试录用公务员公告",
     "url": "https://www.beijing.gov.cn/gongkai/rsxx/gwyzk/202511/t20251110_4267508.html",
-    "content_hash": "bc1f1bd365bea62a77c4ff83dea69dff34f0ce83749098f24ee3ec59ff9fedff",
+    "content_hash": "d5e505a0323d2d5d9410c5404c1aa1e574277ee1d2bae9a3c8b0bf5169910a80",
     "events": {
       "registration": {
         "start": "2025-11-17T09:00:00+08:00",
@@ -272,8 +274,9 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
-    "conflicts": []
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
+    "conflicts": [],
+    "changed_at": "2026-12-27T10:39:25+08:00"
   },
   {
     "region_id": "neimenggu",
@@ -284,7 +287,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -296,7 +299,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -349,7 +352,7 @@
     },
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -383,7 +386,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-25T11:12:05+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -395,7 +398,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -422,7 +425,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -442,7 +445,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": [],
     "changed_at": "2026-12-26T11:06:17+08:00"
   },
@@ -455,7 +458,7 @@
     "events": {},
     "review": true,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -496,7 +499,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   },
   {
@@ -590,7 +593,7 @@
     },
     "review": false,
     "first_seen_at": "2026-11-17T09:37:41+08:00",
-    "last_seen_at": "2026-12-26T11:06:17+08:00",
+    "last_seen_at": "2026-12-27T10:39:25+08:00",
     "conflicts": []
   }
 ]
